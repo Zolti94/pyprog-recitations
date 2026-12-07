@@ -21,7 +21,7 @@ bibtex_bibfiles:
 
 # Information about where the book exists on the web
 repository:
-  url: https://github.com/hag007/pyprog-recitations  # Online location of your book
+  url: https://github.com/Zolti94/pyprog-recitations  # Online location of your book
   branch: master  # Which branch of the repository should be used when creating links (optional)
 
 # Add GitHub buttons to your book
@@ -40,4 +40,4 @@ launch_buttons:
 sphinx:
   config:
     html_static_path:
-      - "utils"
+      - "_static"

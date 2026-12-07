@@ -3,3 +3,9 @@ _static/videos/*
 /_build
 /.ipynb_checkpoints
 */.ipynb_checkpoints
+/files/countries-of-the-world_out.csv
+/clean.txt
+/corrupted.txt
+/infile1.txt
+/infile2.txt
+/out.txt
